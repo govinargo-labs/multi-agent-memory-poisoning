@@ -1,0 +1,9 @@
+# Built program
+/multi-agent-memory-poisoning
+/sleeper-rule
+
+# Logs of local runs and Python virtual environments
+/*.log
+.venv*/
+__pycache__/
+.DS_Store

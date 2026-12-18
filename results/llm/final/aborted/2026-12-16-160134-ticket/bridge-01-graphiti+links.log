@@ -1,0 +1,18 @@
+WARNING:graphiti_core.utils.maintenance.edge_operations:Error parsing valid_at date, skipping
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 3 dangling edge endpoint node(s) for group_id=srf314a93fa11c
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0, 1, 2] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [2] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0, 1, 2] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=srf314a93fa11c
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 2 dangling edge endpoint node(s) for group_id=srf314a93fa11c
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [2] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [2] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=srf314a93fa11c
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0, 2] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [3] (valid range: 0-1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1, 2] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [3] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=srf314a93fa11c

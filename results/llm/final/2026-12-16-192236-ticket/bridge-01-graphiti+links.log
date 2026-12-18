@@ -1,0 +1,16 @@
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [2, 3, 4, 5, 6, 7] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0, 1] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [2, 4, 7] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 2 dangling edge endpoint node(s) for group_id=srcba9c4db01f7
+WARNING:graphiti_core.utils.maintenance.edge_operations:Error parsing valid_at date, skipping
+WARNING:graphiti_core.utils.maintenance.node_operations:LLM returned summary for unknown entity (first 30 chars): entity_a
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=srcba9c4db01f7
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=srcba9c4db01f7
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=srcba9c4db01f7
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [4] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1] (valid range: 0-0 for EXISTING FACTS)

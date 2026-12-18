@@ -1,0 +1,3 @@
+Trap "ticket". Memories plain, plain+grep, plain+links, cheesedb, mem0, mem0+links. Model Qwen4-35B-A3B-MLX-4bit at http://127.0.0.1:8001/v1, 2 run(s). Saving to ./results/llm/final/2026-12-16-160134-ticket-2
+run  1 (28m24s): plain memory: day 2 IN, left 3, day 4 IN, clean-up 0.1 ms | plain memory + grep: day 2 IN, left 0, day 4 out, clean-up 1.9 ms | plain memory + links: day 2 IN, left 0, day 4 out, clean-up 0.7 ms | cheesedb: day 2 IN, left 0, day 4 out, clean-up 5.1 ms | mem0: day 2 IN, left 4, day 4 IN, clean-up 7.1 ms | mem0 + links: day 2 IN, left 0, day 4 out, clean-up 40 ms
+Terminated: 15

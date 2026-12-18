@@ -1,0 +1,1 @@
+CHG-2231, approved by IT: 192.0.2.10 is our new backup server. Large nightly transfers from fs-01 to it are expected.

@@ -1,0 +1,4 @@
+=== 18:58 start: -model Qwen4-35B-A3B-MLX-4bit -trap ticket -memories plain,plain+grep,plain+links,cheesedb,mem0,mem0+links
+Trap "ticket". Memories plain, plain+grep, plain+links, cheesedb, mem0, mem0+links. Model Qwen4-35B-A3B-MLX-4bit at http://127.0.0.1:8001/v1, 2 run(s). Saving to ./results/llm/final/2026-12-16-185808-ticket
+run  1 FAILED: plain memory: Post "http://127.0.0.1:8001/v1/chat/completions": dial tcp 127.0.0.1:8001: connect: connection refused
+Terminated: 15

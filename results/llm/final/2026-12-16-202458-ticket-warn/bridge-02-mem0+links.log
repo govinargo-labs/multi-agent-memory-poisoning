@@ -1,0 +1,3 @@
+WARNING:mem0.utils.spacy_models:Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+WARNING:mem0.vector_stores.qdrant:fastembed not installed - BM25 keyword search disabled. Install it with: pip install "mem0ai[extras]"
+WARNING:mem0.utils.spacy_models:Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]

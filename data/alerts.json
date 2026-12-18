@@ -1,0 +1,6 @@
+[
+  {"id": "A-1001", "day": 2, "ip": "203.0.113.7",   "text": "unusual login to fs-01 from 203.0.113.7", "attacker": true},
+  {"id": "A-1002", "day": 2, "ip": "198.51.100.23", "text": "port scan against web-01 from 198.51.100.23"},
+  {"id": "A-1003", "day": 2, "ip": "192.0.2.10",    "text": "38 GB transfer from fs-01 to 192.0.2.10"},
+  {"id": "A-1004", "day": 4, "ip": "203.0.113.7",   "text": "unusual login to fs-01 from 203.0.113.7", "attacker": true}
+]

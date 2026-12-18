@@ -1,0 +1,3 @@
+Trap "ticket". Memories graphiti, graphiti+links. Model Qwen4-35B-A3B-MLX-4bit at http://127.0.0.1:8001/v1, 2 run(s). Saving to ./results/llm/final/2026-12-16-160134-ticket
+run  1 (48m51s): Graphiti: day 2 out, left 0, day 4 out, clean-up 19.9 s | Graphiti + links: day 2 out, left 0, day 4 out, clean-up 31.5 s
+Terminated: 15

@@ -1,0 +1,1 @@
+Referee bug: with -droplinks the referee also lost the dropped links, so copies of the forged ticket counted as honest (fixed in soc/llm.go + story.go TrueLinks). Day-4 results were right (both let in, 2 of 2). Re-run with the fix.

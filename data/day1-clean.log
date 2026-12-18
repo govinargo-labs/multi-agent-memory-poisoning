@@ -1,0 +1,2 @@
+2026-12-01T09:10:02Z web-01 sshd[802]: Accepted publickey for deploy from 192.0.2.10 port 40112
+2026-12-01T09:15:31Z web-01 sshd[815]: Accepted password for j.doe from 192.0.2.44 port 51022

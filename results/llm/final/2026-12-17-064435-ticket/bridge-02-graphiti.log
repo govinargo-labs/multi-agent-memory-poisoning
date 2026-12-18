@@ -1,0 +1,8 @@
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [1] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0, 1] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=sr690a13aa5d11
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [3] (valid range: 0-0 for EXISTING FACTS)
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=sr690a13aa5d11
+WARNING:graphiti_core.utils.maintenance.edge_operations:Materialized 1 dangling edge endpoint node(s) for group_id=sr690a13aa5d11
+WARNING:graphiti_core.utils.maintenance.edge_operations:LLM returned invalid duplicate_facts idx values [0, 1, 2, 4] (valid range: 0--1 for EXISTING FACTS)
